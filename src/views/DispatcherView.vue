@@ -2,7 +2,17 @@
     <div id="orders">
       <div id="orderList">
         <div v-for="(order, key) in orders" v-bind:key="'order'+key">
-          #{{ key }}: {{ order.orderItems.join(", ") }}
+          #{{ key }}: 
+          <ul>
+            <li v-for="(amount, burgerName) in order.orderItems" v-bind:key="burgerName">
+              {{ burgerName }}: {{ amount }}
+            </li>
+            <li>Namn: {{ order.details.fn }} {{ order.details.ln }}</li>
+            <li>E-post: {{ order.details.em }}</li>
+            <li v-if="order.details.otherInfo">Övrigt: {{ order.details.otherInfo }}</li>
+            <li>Könstillhörighet: {{ order.details.gender }}</li>
+            <li>Betalningsmetod: {{ order.details.rcp }}</li>
+          </ul>
         </div>
         <button v-on:click="clearQueue">Clear Queue</button>
       </div>

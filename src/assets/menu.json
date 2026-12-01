@@ -1,0 +1,24 @@
+
+[
+  {
+    "name": "Monster Truck Burger",
+    "kCal": 782,
+    "lactose": true,
+    "gluten": true,
+    "URL_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNpLGAUsxmNY8bgaTeA1z4bvQX8SPD9H2WTdB5wP9TEw&s=10"
+  },
+  {
+    "name": "Cheeseburger Maximum",
+    "kCal": 7200,
+    "lactose": true,
+    "gluten": false,
+    "URL_image": "https://brams.se/img/hitta-brams.webp"
+    },
+  {
+    "name": "Sweet Home Fries",
+    "kCal": 8,
+    "lactose": false,
+    "gluten": false,
+    "URL_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu_yI7rwoa-Mr_bB7MRNaaBZXFYpd856V6iG9jlEokaw&s=10"
+  }
+]
